@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.85);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+object-fit:contain;
+border-radius:50%;
+background:white;
+padding:5px;
+}
+
+.logo h2{
+font-size:28px;
+letter-spacing:2px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#bdbdbd;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(to bottom,#000,#111);
+}
+
+.hero h1{
+font-size:75px;
+letter-spacing:5px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+color:#bdbdbd;
+max-width:700px;
+}
+
+.btns{
+margin-top:30px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.btn{
+padding:14px 30px;
+border:2px solid white;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+color:black;
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+color:#cfcfcf;
+line-height:1.8;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+border:1px solid #222;
+transition:.4s;
+opacity:0;
+transform:translateY(50px);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+border-color:white;
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.work{
+height:220px;
+overflow:hidden;
+border-radius:20px;
+}
+
+.work img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+
+.work img:hover{
+transform:scale(1.1);
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:15px 30px;
+text-decoration:none;
+color:white;
+border:1px solid white;
+border-radius:50px;
+transition:.3s;
+}
+
+.contact a:hover{
+background:white;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid #222;
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="05964716f92e62edd5bb8706d05d9841.jpg" alt="Nova Studio">
+<h2>NOVA</h2>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>NOVA STUDIO</h1>
+
+<p>
+Professional Web Design, Video Editing & Advertising Solutions
+</p>
+
+<div class="btns">
+
+<a href="#services" class="btn">
+Our Services
+</a>
+
+<a href="https://wa.me/201555536700" class="btn">
+WhatsApp
+</a>
+
+<a href="https://vm.tiktok.com/ZS9jYynKaRh8o-ZnaKT/" class="btn">
+TikTok
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+Nova Studio specializes in creating modern websites, professional video editing, and high-converting advertising content.
+We help creators, businesses, and brands build a powerful digital presence.
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🌐 Web Design</h3>
+<p>Modern responsive websites for businesses and creators.</p>
+</div>
+
+<div class="card">
+<h3>🎬 Video Editing</h3>
+<p>Professional editing for TikTok, YouTube and social media.</p>
+</div>
+
+<div class="card">
+<h3>📢 Advertising</h3>
+<p>Creative advertising campaigns that attract customers.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2 class="title">Portfolio</h2>
+
+<div class="portfolio">
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000">
+</div>
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?w=1000">
+</div>
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1000">
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<a href="https://wa.me/201555536700">WhatsApp</a>
+
+<a href="https://vm.tiktok.com/ZS9jYynKaRh8o-ZnaKT/">TikTok</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Nova Studio - All Rights Reserved
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll',()=>{
+cards.forEach(card=>{
+const top = card.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+card.classList.add('show');
+}
+});
+});
+</script>
+
+</body>
+</html>
